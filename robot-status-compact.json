@@ -1,0 +1,1 @@
+{"robot_id":"RX-204","battery_percentage":82,"online":true,"current_location":{"building":"STEM Lab","room":214,"charging_station_nearby":false},"sensor_readings":{"temperature_celsius":22.4,"distance_centimeters":138,"light_level":"normal"},"active_tasks":["scan classroom","deliver supplies","report battery level"],"last_command_received":"return to base after delivery"}
